@@ -1,73 +1,147 @@
-# React + TypeScript + Vite
+# 🚗 GreenFleet AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**AI-powered fleet intelligence without expensive IoT hardware.** GreenFleet AI is an intelligent fleet management dashboard that leverages machine learning to optimize fuel consumption, predict vehicle maintenance, and reduce carbon emissions in real-time.
 
-Currently, two official plugins are available:
+## 📋 About GreenFleet
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+GreenFleet AI empowers fleet operators with:
 
-## React Compiler
+- Predictive Maintenance: Detect equipment failures before they happen using advanced ML algorithms
+- Fuel Optimization: Track, analyze, and reduce fuel consumption intelligently across your fleet
+- Route Intelligence: Optimize routes for time efficiency and cost savings
+- Carbon Footprint Tracking: Monitor and reduce CO₂ emissions per vehicle
+- Professional Analytics Dashboard: Real-time insights with intuitive, warm-themed visualizations
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Designed for modern logistics companies, GreenFleet operates without expensive IoT infrastructure, making enterprise-grade fleet analytics accessible and cost-effective.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Quick Start
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Prerequisites
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Node.js 16+ 
+- npm or yarn
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/gwash3256/Green-Fleet.git
+cd Green-Fleet
+
+# Install dependencies
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Development
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+# Start dev server with hot reload
+npm run dev
 ```
+
+Open `http://localhost:5173` in your browser.
+
+### Production Build
+
+```bash
+# Build optimized production bundle
+npm run build
+
+# Preview production build locally
+npm run preview
+```
+##  Project Structure
+
+```
+Green-Fleet/
+├── src/
+│   ├── pages/              # Page components
+│   │   ├── LandingPage.tsx   # Public landing page
+│   │   ├── Dashboard.tsx      # Main analytics dashboard
+│   │   ├── Analytics.tsx      # Detailed analytics view
+│   │   └── Login.tsx          # Authentication page
+│   ├── components/         # Reusable UI components
+│   │   └── layout/
+│   │       ├── Navbar.tsx     # Navigation header
+│   │       └── Footer.tsx     # Footer component
+│   ├── layouts/            # Layout wrappers
+│   │   └── mainLayout.tsx    # Main app layout
+│   ├── hooks/              # Custom React hooks
+│   │   └── useFetch.ts      # API data fetching
+│   ├── services/           # API & external services
+│   │   └── api.ts          # Axios instance config
+│   ├── styles.css          # Global styling (warm beige theme)
+│   ├── index.css           # CSS entry point
+│   ├── App.tsx             # Main app component with routing
+│   └── main.tsx            # React DOM render entry
+├── public/                 # Static assets
+├── package.json             # Dependencies & scripts
+├── tsconfig.json           # TypeScript configuration
+└── vite.config.ts          # Vite build configuration
+```
+##  Tech Stack
+
+**Frontend Framework** | React 19 + TypeScript |
+**Build Tool** | Vite 8 |
+**Routing** | React Router v7 |
+**Styling** | Custom CSS (warm beige gradient theme) |
+**HTTP Client** | Axios |
+**Icons** | React Icons (FontAwesome) |
+**Linting** | ESLint + TypeScript ESLint |
+
+---
+
+##  Key Features
+
+### Landing Page
+- Hero section with compelling value proposition
+- Statistics showcase (25% fuel savings, 40% downtime reduction, 18% CO₂ reduction)
+- Feature highlights with smooth animations
+- Call-to-action buttons → Dashboard / Login
+
+### Dashboard
+- KPI cards displaying real-time fleet metrics
+- Fuel trends visualization placeholder
+- Vehicle health monitoring panel
+- Recent activity feed
+- Responsive grid layout
+
+### Analytics (In Progress)
+- Dedicated analytics view for deep-dive analysis
+- Custom chart configurations
+
+### Navigation
+- Responsive navbar with glassy effect
+- Warm gradient theme throughout
+- Professional spacing and typography
+
+---
+
+## 🔧 Configuration
+
+### Environment Variables
+
+Create a `.env` file in the project root:
+
+```env
+VITE_API_BASE_URL=http://localhost:5000
+```
+
+## 📝 Scripts
+
+```bash
+npm run dev        # Start development server
+npm run build      # Build for production
+npm run preview    # Preview production build
+npm run lint       # Run ESLint checks
+```
+
+
+## 📄 License
+
+MIT License - See LICENSE file for details.
+
+
+**Built with enthusiasm for smarter fleet management.**
